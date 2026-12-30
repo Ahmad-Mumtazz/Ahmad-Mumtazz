@@ -45,12 +45,12 @@ I design, build and launch web apps, SaaS platforms and AI automations. Most of 
 
 ## What I use
 
-| | |
-|---|---|
-| **Backend** | Laravel, PHP, Node.js, Express, REST APIs, WebSockets |
-| **Frontend** | React, Next.js, TypeScript, Redux Toolkit, Tailwind CSS |
-| **Data** | PostgreSQL, MySQL, MongoDB, Redis |
-| **AI and automation** | n8n, Gemini API, webhooks |
-| **Delivery** | Docker, Nginx, GitHub Actions, Cloudflare, Vercel |
+<table>
+  <tr><td><b>Backend</b></td><td>Laravel, PHP, Node.js, Express, REST APIs, WebSockets</td></tr>
+  <tr><td><b>Frontend</b></td><td>React, Next.js, TypeScript, Redux Toolkit, Tailwind CSS</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL, MySQL, MongoDB, Redis</td></tr>
+  <tr><td><b>AI and automation</b></td><td>n8n, Gemini API, webhooks</td></tr>
+  <tr><td><b>Delivery</b></td><td>Docker, Nginx, GitHub Actions, Cloudflare, Vercel</td></tr>
+</table>
 
 BS Computer Science, Government College University Faisalabad.
